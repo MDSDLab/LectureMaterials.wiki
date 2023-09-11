@@ -43,7 +43,7 @@ The most simple solution is to install and run the modeling tools in our compute
 We also prepared a virtual machine where all the modeling environments are preinstalled.
 
 - Install VirtualBox 7.0.10: https://www.virtualbox.org/wiki/Downloads
-- Download virtual machine from the Microsoft Share (Teams channel of the course)
+- Download virtual machine using the following link: https://share.mit.bme.hu/index.php/s/4te6srbKkRXeYZ2/download?path=%2F&files=BME-MDSD-23-v1.ova.
 - Start virtual machine in VirtualBox.
 - Use the following `username`/`password `: `cloud`/`LaborImage`
 
