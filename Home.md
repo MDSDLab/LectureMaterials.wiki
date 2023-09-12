@@ -1,6 +1,6 @@
 # Infrastruktúra
 
-A laborfeladatok megoldásához szükséges infrastruktúra leírása [itt található](Infrastructure.md).
+A laborfeladatok megoldásához szükséges infrastruktúra leírása [itt található](Infrastructure).
 
 # 0. labor (szorgalmi)
 
@@ -10,7 +10,7 @@ Határidő 1 bónuszpontért: Szeptember 14. csütörtök reggel 8:00.
 
 # 1. labor - Xcore metamodell
 
-Az [1. laborfeladat](1.-Laborfeladat) célja a [WebTest nyelv](WebTestLanguageSpecification.md) metamodelljének kialakítása.
+Az [1. laborfeladat](1.-Laborfeladat) célja a [WebTest nyelv](WebTestLanguageSpecification) metamodelljének kialakítása.
 
 Határidő: Szeptember 19. kedd 23:59.
 
