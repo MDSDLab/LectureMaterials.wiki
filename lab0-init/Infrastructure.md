@@ -1,5 +1,3 @@
-# Infrastructure
-
 During the laboratory sessions, we are using modeling and programing environments. We prepared three ways to use those tools.
 
 ## Install Instructions
