@@ -1,54 +1,21 @@
-# Infrastructure
+# Infrastruktúra
 
-During the laboratory sessions, we are using modeling and programing environments. We prepared three ways to use those tools.
+A laborfeladatok megoldásához szükséges infrastruktúra leírása [itt található](lab0-init/Infrastructure.md).
 
-## Install Instructions
+# 0. labor (szorgalmi)
 
-The most simple solution is to install and run the modeling tools in our computer directly. In the following we give a detailed step-by-step installation instructions.
+A [0. laborfeladat](lab0-init/Feladat.md) célja annak ellenőrzése, hogy mindenki működésre bírta-e a fejlesztőkörnyezet és a kiadott GitHub repositoryt.
 
-### Java
-- Install OpenJDK 11. (windows use Temurin jdk, linux adoptium)
+Határidő 1 bónuszpontért: Szeptember 14. csütörtök reggel 8:00.
 
-### Eclipse
-- Install Eclipse Modeling Tools from https://www.eclipse.org/downloads/packages/release/2023-06/r/eclipse-modeling-tools
+# 1. labor - Xcore metamodell
 
-- Install some packages
-    - using Help | Install | Install new software
-    - select 2023-06 releases
-    - Select the following packages:    
-        - Xtext complete SDK
-        - Xtend IDE
-        - EMF - Eclipse Modeling Framework Xcore SDK
-        - VIATRA Query and Transformation SDK
-    - Continue and finish with the Next and Finish buttons, wait for the installation to finish, and press Restart when aksed.
+Az [1. laborfeladat](lab1-xcore/Feladat.md) célja a [WebTest nyelv](lab1-xcore/WebTestLanguageSpecification.md) metamodelljének kialakítása.
 
-- Make sure that the default encoding is UTF-8: Window | Preferences | General | Workspace | Text file encoding.
-- Similarly make sure the New text file line delimiter is Unix.
-- If you have problems with typing with Hungarian keyboard layout and hotkeys, go to Windows | Preferences | General | Keys and remove bindings with CTRL+ALT.
-- Set up java execution environment in eclipse: Windows | Preferences | Java | Installed JREs | Add. Select the installation path of your SDK (like `/usr/lib/jvm/java-17-openjdk-amd64`, without bin and lib)
-- Under "Installed JREs" set up the "Execution Environment", select JavaSE-17 on the left hand side, and select "java-17-<your installed verson>". If you see "jre [perfect match]" only on the right hand side, restart eclipse.
-- Press Apply and Close.
+Határidő: Szeptember 19. kedd 23:59.
 
-### IntelliJ IDEA
-- Install IntelliJ IDEA Community Edition https://www.jetbrains.com/idea/download/
-- On Linux, unpack the tar.gz file, navigate into ~/bin, and run the ./idea.sh command to run IntelliJ IDEA.
-- When creating a new project, select the JDK that you have installed in the first section.
-- For an existing project, set the JDK in the following places:
-    - File | Project Settings | Project | SDK
-    - File | Project Settings | Modules | Dependencies
-    - Apply and Close
-- Install the ANTLR plugin at File | Settings | Plugins --> search for "antlr" in Marketplace, install, then restart the IDE.
+# 2. labor - Xtext fordító és Xtend generátor
 
-## Virtual Machine
-We also prepared a virtual machine where all the modeling environments are preinstalled.
+A [2. laborfeladat](lab2-xtext-xtend/Feladat.md) célja Xtext segítségével fordító és Eclipse IDE támogatás, valamint Xtend segítségével kódgenerátor készítése a [WebTest nyelvhez](lab1-xcore/WebTestLanguageSpecification.md).
 
-- Install VirtualBox 7.0.10: https://www.virtualbox.org/wiki/Downloads
-- Download virtual machine using the following link: https://share.mit.bme.hu/index.php/s/4te6srbKkRXeYZ2/download?path=%2F&files=BME-MDSD-23-v1.ova.
-- Start virtual machine in VirtualBox.
-- Use the following `username`/`password `: `cloud`/`LaborImage`
-
-## Cloud
-
-If there is any difficulties with the virtual machine, we can provide a limited number of cloud computers.
-
-
+Határidő: Október 9. hétfő 23:59.
