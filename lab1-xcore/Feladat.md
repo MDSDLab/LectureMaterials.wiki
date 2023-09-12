@@ -5,7 +5,7 @@
 1. Csináljátok végig az [Xcore Wiki](https://wiki.eclipse.org/Xcore) oldalon található tutorialt!
 2. Az [mdsd-2023-lab1-xcore](https://github.com/MDSDLab/mdsd-2023-lab1-xcore) repóból másoljátok át a **webtest.model** és **webtest.model.tests** projekteket közvetlenül a saját repótok gyökerébe!
 3. Nyissátok meg a **webtest.model** és **webtest.model.tests** projekteket Eclipse alatt!
-4. Oldjátok meg az alábbiakban leírt feladatokat!
+4. Oldjátok meg az alábbiakban leírt feladatokat, figyelembe véve a [számotokra kiosztott bővítményeket](ExtrasTable2023.md)!
 5. Készítsetek egy **hw1** nevű **tag**-et az utolsó commitra!
 
 ## Metamodell készítése a WebTest nyelvhez
