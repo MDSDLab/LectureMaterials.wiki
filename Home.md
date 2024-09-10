@@ -1,3 +1,8 @@
+
+# The infrastructure description below is outdated, laboratory materials contain the relevant information for each lab.
+
+***
+
 # Infrastructure
 
 During the laboratory sessions, we are using modeling and programming environments. We prepared three ways to use those tools.
